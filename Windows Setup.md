@@ -51,9 +51,9 @@
 
 ### CopyQ:
 - Open terminal as administrator.
-- Paste this command: reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" /v "DisabledHotkeys" /t REG_SZ /d "V" /f
+- Paste this command: `reg add "HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced" /v "DisabledHotkeys" /t REG_SZ /d "V" /f`
 - Restart explorer. 
-- Set Win + V shortcut to CopyQ.
+- Set `Win + V` shortcut to CopyQ.
 
 ### MS Office Suite (Download All Fonts at once):
 - Open any MS Office product that contains support for the fonts (preferably MS Word).
@@ -332,4 +332,4 @@
 - Select Execute Restore Operations to perform Restore (or Execute Backup Operation to perform backup).
 
 ## Extra Steps
-- Make a New template for New Empty File using Regedit.
+- Make a New template for New Empty File using Regedit. Alternatively, use `New+` from `Powertoys`.
